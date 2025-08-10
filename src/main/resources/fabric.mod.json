@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "marmod",
+  "version": "${version}",
+  "name": "MarMod",
+  "description": "A Minecraft mod built with Fabric",
+  "authors": [
+    "YourName"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/marmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.MarMod"
+    ],
+    "client": [
+      "com.example.MarModClient"
+    ]
+  },
+  "mixins": [
+    "marmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
+
