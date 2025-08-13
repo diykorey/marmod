@@ -8,7 +8,7 @@ class MarModTest {
     void testModId() {
         assertEquals("marmod", MarMod.MOD_ID);
     }
-
+    
     @Test
     void testLoggerExists() {
         assertNotNull(MarMod.LOGGER);
